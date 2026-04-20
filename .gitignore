@@ -1,0 +1,6 @@
+.DS_Store
+.env
+/dummycert
+/.idea
+dist/
+.vscode

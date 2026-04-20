@@ -1,0 +1,10 @@
+.git
+.github
+.idea
+.vscode
+*.exe
+*.test
+*.out
+cover.out
+MITM
+dummycert
